@@ -1,0 +1,15 @@
+{
+  "name": "macos-calendar",
+  "version": "0.1.0",
+  "description": "Read and manage the macOS Calendar (every account in Calendar.app) through a local MCP server. Requires running install.sh once.",
+  "author": { "name": "G3rmain", "url": "https://github.com/G3rmain" },
+  "homepage": "https://github.com/G3rmain/macos-calendar-mcp",
+  "repository": "https://github.com/G3rmain/macos-calendar-mcp",
+  "license": "MIT",
+  "keywords": ["calendar", "macos", "eventkit", "icloud", "exchange", "mcp"],
+  "mcpServers": {
+    "calendar": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/launch.sh"
+    }
+  }
+}

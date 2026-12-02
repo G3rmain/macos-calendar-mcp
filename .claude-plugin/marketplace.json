@@ -1,0 +1,15 @@
+{
+  "name": "macos-calendar-mcp",
+  "owner": { "name": "G3rmain", "url": "https://github.com/G3rmain" },
+  "metadata": {
+    "description": "macOS Calendar MCP server for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "macos-calendar",
+      "source": "./",
+      "description": "Read and manage the macOS Calendar (every account in Calendar.app) through a local MCP server.",
+      "category": "productivity"
+    }
+  ]
+}
